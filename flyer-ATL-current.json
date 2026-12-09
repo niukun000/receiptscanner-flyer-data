@@ -1,0 +1,520 @@
+{
+ "schemaVersion": 1,
+ "retailer": "costco-ca",
+ "channel": "warehouse",
+ "region": "ATL",
+ "currency": "CAD",
+ "publishedAt": "2026-12-07T00:00:00-04:00",
+ "offers": [
+  {
+   "offerId": "atl-2026-12-07-2013220",
+   "itemNumbers": [
+    "2013220",
+    "2013221",
+    "2013222",
+    "2013223",
+    "2013224"
+   ],
+   "name": "Scotch & Soda women's crew neck sweater",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 2199,
+   "discountCents": 500,
+   "salePriceCents": 1699
+  },
+  {
+   "offerId": "atl-2026-12-07-2040850",
+   "itemNumbers": [
+    "2040850",
+    "2040851",
+    "2040852",
+    "2040853",
+    "2040854",
+    "2040855",
+    "2040856"
+   ],
+   "name": "Bench men's fleece full-zip",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 2999,
+   "discountCents": 800,
+   "salePriceCents": 2199
+  },
+  {
+   "offerId": "atl-2026-12-07-1831999",
+   "itemNumbers": [
+    "1831999",
+    "1832000",
+    "1832001",
+    "1832002",
+    "1832003",
+    "1832004",
+    "1832005"
+   ],
+   "name": "Bench men's fleece jogger",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 2499,
+   "discountCents": 600,
+   "salePriceCents": 1899
+  },
+  {
+   "offerId": "atl-2026-12-07-2509644",
+   "itemNumbers": [
+    "2509644"
+   ],
+   "name": "Lyra accent mat (73 x 116 cm)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 1999,
+   "discountCents": 400,
+   "salePriceCents": 1599
+  },
+  {
+   "offerId": "atl-2026-12-07-1781166",
+   "itemNumbers": [
+    "1781166"
+   ],
+   "name": "Dog Delights chewy lamb sticks (1.25 kg)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 1999,
+   "discountCents": 400,
+   "salePriceCents": 1599
+  },
+  {
+   "offerId": "atl-2026-12-07-45590",
+   "itemNumbers": [
+    "45590"
+   ],
+   "name": "Pomegranate arils (4 x 4 oz)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": null,
+   "discountCents": 300,
+   "salePriceCents": null
+  },
+  {
+   "offerId": "atl-2026-12-07-1669669",
+   "itemNumbers": [
+    "1669669"
+   ],
+   "name": "Tim Hortons original blend (80 K-Cups)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 5499,
+   "discountCents": 1500,
+   "salePriceCents": 3999
+  },
+  {
+   "offerId": "atl-2026-12-07-965949",
+   "itemNumbers": [
+    "965949"
+   ],
+   "name": "Cuisine Adventures spanakopita (1.36 kg)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 1999,
+   "discountCents": 400,
+   "salePriceCents": 1599
+  },
+  {
+   "offerId": "atl-2026-12-07-2544848",
+   "itemNumbers": [
+    "2544848"
+   ],
+   "name": "Olympic Southern Crunch wings (2 kg)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 2599,
+   "discountCents": 600,
+   "salePriceCents": 1999
+  },
+  {
+   "offerId": "atl-2026-12-07-432063",
+   "itemNumbers": [
+    "432063"
+   ],
+   "name": "KS goat cheese (2 x 300 g)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 999,
+   "discountCents": 200,
+   "salePriceCents": 799
+  },
+  {
+   "offerId": "atl-2026-12-07-525",
+   "itemNumbers": [
+    "525"
+   ],
+   "name": "Nestle Carnation Simply hot chocolate (1.9 kg)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 1699,
+   "discountCents": 400,
+   "salePriceCents": 1299
+  },
+  {
+   "offerId": "atl-2026-12-07-100778",
+   "itemNumbers": [
+    "100778"
+   ],
+   "name": "Frito-Lay Munchies snack mix (1.1 kg)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 949,
+   "discountCents": 250,
+   "salePriceCents": 699
+  },
+  {
+   "offerId": "atl-2026-12-07-1005175",
+   "itemNumbers": [
+    "1005175"
+   ],
+   "name": "Savanna Orchards honey roasted nut mix (850 g)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 1899,
+   "discountCents": 400,
+   "salePriceCents": 1499
+  },
+  {
+   "offerId": "atl-2026-12-07-8863654",
+   "itemNumbers": [
+    "8863654"
+   ],
+   "name": "Crunchmaster Perfect Pairings (4 x 142 g)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 1799,
+   "discountCents": 400,
+   "salePriceCents": 1399
+  },
+  {
+   "offerId": "atl-2026-12-07-2055797",
+   "itemNumbers": [
+    "2055797"
+   ],
+   "name": "Lindt pralines classiques (407 g)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 2299,
+   "discountCents": 500,
+   "salePriceCents": 1799
+  },
+  {
+   "offerId": "atl-2026-12-07-1004942",
+   "itemNumbers": [
+    "1004942"
+   ],
+   "name": "Olympic cocktail sausages (4 x 500 g)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 1999,
+   "discountCents": 400,
+   "salePriceCents": 1599
+  },
+  {
+   "offerId": "atl-2026-12-07-2633625",
+   "itemNumbers": [
+    "2633625"
+   ],
+   "name": "Charmin bath tissue (30 x 185)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 2999,
+   "discountCents": 600,
+   "salePriceCents": 2399
+  },
+  {
+   "offerId": "atl-2026-12-07-4645656",
+   "itemNumbers": [
+    "4645656"
+   ],
+   "name": "Tide Pods with Downy (104)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 3399,
+   "discountCents": 700,
+   "salePriceCents": 2699
+  },
+  {
+   "offerId": "atl-2026-12-07-2777815",
+   "itemNumbers": [
+    "2777815"
+   ],
+   "name": "Oral-B iO brush heads (7)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 5999,
+   "discountCents": 1200,
+   "salePriceCents": 4799
+  },
+  {
+   "offerId": "atl-2026-12-07-1896371",
+   "itemNumbers": [
+    "1896371"
+   ],
+   "name": "Gillette Fusion 5 cartridges (18)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 6499,
+   "discountCents": 1300,
+   "salePriceCents": 5199
+  },
+  {
+   "offerId": "atl-2026-12-07-8827199",
+   "itemNumbers": [
+    "8827199"
+   ],
+   "name": "Febreze air freshener (4 x 230 g)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 1399,
+   "discountCents": 300,
+   "salePriceCents": 1099
+  },
+  {
+   "offerId": "atl-2026-12-07-1806326",
+   "itemNumbers": [
+    "1806326"
+   ],
+   "name": "3-step stool",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 4999,
+   "discountCents": 1000,
+   "salePriceCents": 3999
+  },
+  {
+   "offerId": "atl-2026-12-07-2034221",
+   "itemNumbers": [
+    "2034221"
+   ],
+   "name": "Miu mixing bowls (14 pc)",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 3999,
+   "discountCents": 1000,
+   "salePriceCents": 2999
+  },
+  {
+   "offerId": "atl-2026-12-07-6536972",
+   "itemNumbers": [
+    "6536972"
+   ],
+   "name": "House & Home faux fur throw",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 4999,
+   "discountCents": 1000,
+   "salePriceCents": 3999
+  },
+  {
+   "offerId": "atl-2026-11-23-9508277",
+   "itemNumbers": [
+    "9508277"
+   ],
+   "name": "LG 77 in. B6E OLED 4K TV",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 229499,
+   "discountCents": 40000,
+   "salePriceCents": 189499
+  },
+  {
+   "offerId": "atl-2026-11-23-8785565",
+   "itemNumbers": [
+    "8785565"
+   ],
+   "name": "Hisense 65 in. M75SR",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 79499,
+   "discountCents": 20000,
+   "salePriceCents": 59499
+  },
+  {
+   "offerId": "atl-2026-11-23-8785575",
+   "itemNumbers": [
+    "8785575"
+   ],
+   "name": "Hisense 75 in. M75SR",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 109499,
+   "discountCents": 30000,
+   "salePriceCents": 79499
+  },
+  {
+   "offerId": "atl-2026-11-23-6688055",
+   "itemNumbers": [
+    "6688055"
+   ],
+   "name": "TCL 55 in. M8L Pro",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 79499,
+   "discountCents": 25000,
+   "salePriceCents": 54499
+  },
+  {
+   "offerId": "atl-2026-11-23-5506975",
+   "itemNumbers": [
+    "5506975"
+   ],
+   "name": "Samsung 75 in. U7900H",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 79499,
+   "discountCents": 10000,
+   "salePriceCents": 69499
+  },
+  {
+   "offerId": "atl-2026-11-23-2056897",
+   "itemNumbers": [
+    "2056897"
+   ],
+   "name": "MSI 27 in. OLED monitor",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 49999,
+   "discountCents": 10000,
+   "salePriceCents": 39999
+  },
+  {
+   "offerId": "atl-2026-11-23-1479885",
+   "itemNumbers": [
+    "1479885"
+   ],
+   "name": "Acer Aspire Lite 15.6 in.",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 119999,
+   "discountCents": 30000,
+   "salePriceCents": 89999
+  },
+  {
+   "offerId": "atl-2026-11-23-2087969",
+   "itemNumbers": [
+    "2087969"
+   ],
+   "name": "HP OmniBook 3 16 in.",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 144999,
+   "discountCents": 40000,
+   "salePriceCents": 104999
+  },
+  {
+   "offerId": "atl-2026-11-23-9877445",
+   "itemNumbers": [
+    "9877445"
+   ],
+   "name": "HP OmniBook 5 OLED 14 in.",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 149999,
+   "discountCents": 25000,
+   "salePriceCents": 124999
+  },
+  {
+   "offerId": "atl-2026-11-23-8777940",
+   "itemNumbers": [
+    "8777940"
+   ],
+   "name": "Samsung S26 FE 128GB",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 104899,
+   "discountCents": 18000,
+   "salePriceCents": 86899
+  },
+  {
+   "offerId": "atl-2026-11-23-2076124",
+   "itemNumbers": [
+    "2076124",
+    "2076126"
+   ],
+   "name": "Bose QuietComfort SC (2nd gen)",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 43899,
+   "discountCents": 17000,
+   "salePriceCents": 26899
+  },
+  {
+   "offerId": "atl-2026-11-23-3824030",
+   "itemNumbers": [
+    "3824030"
+   ],
+   "name": "Shokz OpenRun SE",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 12999,
+   "discountCents": 4000,
+   "salePriceCents": 8999
+  },
+  {
+   "offerId": "atl-2026-11-23-5418525",
+   "itemNumbers": [
+    "5418525"
+   ],
+   "name": "Galaxy Tab A11+ 128GB",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 42899,
+   "discountCents": 16000,
+   "salePriceCents": 26899
+  },
+  {
+   "offerId": "atl-2026-11-23-7774114",
+   "itemNumbers": [
+    "7774114"
+   ],
+   "name": "Philips shaver Series 6000",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 13499,
+   "discountCents": 3500,
+   "salePriceCents": 9999
+  },
+  {
+   "offerId": "atl-2026-11-23-2884210",
+   "itemNumbers": [
+    "2884210"
+   ],
+   "name": "Chefman Crispinator Max 25L",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 19999,
+   "discountCents": 4000,
+   "salePriceCents": 15999
+  },
+  {
+   "offerId": "atl-2026-11-23-2034925",
+   "itemNumbers": [
+    "2034925"
+   ],
+   "name": "Elizabeth Arden Visible Difference cream",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 4899,
+   "discountCents": 2000,
+   "salePriceCents": 2899
+  },
+  {
+   "offerId": "atl-2026-11-23-2034926",
+   "itemNumbers": [
+    "2034926"
+   ],
+   "name": "Elizabeth Arden hyaluronic capsules",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-20",
+   "regularPriceCents": 4899,
+   "discountCents": 1200,
+   "salePriceCents": 3699
+  }
+ ],
+ "_note": "Verified against the real Costco (West/ON/Atlantic) flyer at flyers.smartcanucks.ca, Dec 7-20 2026, via on-device OCR."
+}
