@@ -19,7 +19,7 @@ class Pipeline(unittest.TestCase):
     def setUp(self):
         self.docs={r:json.loads((ROOT/f'flyer-{r}-current.json').read_text()) for r in REGIONS}
         self.doc=self.docs['ON']
-        self.row=json.loads((ROOT/'flyer-ON-2026-12-07.json').read_text())['offers'][0]
+        self.row=json.loads((ROOT/'flyer/2026-12-07/flyer-ON-2026-12-07.json').read_text())['offers'][0]
         self.manifest={'regions':{r:{'validFrom':'2026-12-07'} for r in REGIONS},'feeds':digest(self.docs)}
 
     def test_existing(self):
@@ -146,8 +146,8 @@ class Pipeline(unittest.TestCase):
             out=root/'out'
             sync.run(out,root)
             self.assertEqual(len(batch(out)),9)
-            for file in out.iterdir():
-                (root/file.name).write_bytes(file.read_bytes())
+            import shutil
+            shutil.copytree(out,root,dirs_exist_ok=True)
             extraction.reset_mock()
             sync.run(root/'unchanged',root)
             extraction.assert_not_called()
@@ -164,3 +164,19 @@ class Pipeline(unittest.TestCase):
                'Valide du 7 au 20 décembre 2026','ÉCONOMISEZ','5 $']
         col=[dict(x=0.01,y=i/100,height=0.009,confidence=1,text=t) for i,t in enumerate(texts)]
         self.assertEqual(card(col,3)['name'],'Écouteurs sans fil de démonstration')
+
+
+    def test_date_folders(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / 'staged'
+            stage(out, self.docs, self.manifest)
+            files = batch(out)
+            for region in REGIONS:
+                filename = f'flyer-{region}-2026-12-07.json'
+                self.assertIn(f'flyer/2026-12-07/{filename}', files)
+                self.assertFalse((out / filename).exists())
+                self.assertEqual((out / 'flyer' / '2026-12-07' / filename).read_bytes(),
+                                 (out / f'flyer-{region}-current.json').read_bytes())
+            self.manifest['regions']['QC']['validFrom'] = '../invalid'
+            with self.assertRaises(ValueError):
+                stage(Path(tmp) / 'bad', self.docs, self.manifest)

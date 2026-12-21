@@ -45,6 +45,11 @@ def verify(rows,index):
     return seen
 
 
+def archive_name(region, start):
+    check(region in REGIONS and dt.date.fromisoformat(start).isoformat() == start, 'Bad archive path')
+    return f'flyer/{start}/flyer-{region}-{start}.json'
+
+
 def stage(folder,docs,manifest):
     check(set(docs)==set(REGIONS),'Incomplete regions')
     files={}
@@ -52,7 +57,7 @@ def stage(folder,docs,manifest):
         validate(doc,region)
         start=manifest['regions'][region]['validFrom']
         files[f'flyer-{region}-current.json']=doc
-        files[f'flyer-{region}-{start}.json']=doc
+        files[archive_name(region,start)]=doc
     files[MANIFEST]=manifest
     check(not folder.exists(),'Output must be a new staging directory')
     folder.parent.mkdir(exist_ok=True,parents=True)
@@ -61,10 +66,11 @@ def stage(folder,docs,manifest):
         target.mkdir()
         for name,value in files.items():
             path=target/name
+            path.parent.mkdir(parents=True,exist_ok=True)
             path.write_text(json.dumps(value,ensure_ascii=False,indent=1)+'\n')
             decoded=json.loads(path.read_text())
             if name!=MANIFEST:
-                validate(decoded,name.split('-')[1])
+                validate(decoded,path.name.split('-')[1])
         os.replace(target,folder)
 
 

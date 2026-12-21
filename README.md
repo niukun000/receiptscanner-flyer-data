@@ -16,6 +16,10 @@ The app always fetches the **stable** regional filenames below, never dated ones
 - Quebec (`QC`): `https://niukun000.github.io/receiptscanner-flyer-data/flyer-QC-current.json`
 - Atlantic Canada (`ATL` — NB, NS, NL, PE): `https://niukun000.github.io/receiptscanner-flyer-data/flyer-ATL-current.json`
 
+## [Flyer archive](flyer/)
+
+Each date folder holds the regional snapshots for that promotion period. For example, [December 21, 2026](flyer/2026-12-21/) contains four JSON files. The workflow creates each new folder automatically and keeps the current feeds at the stable URLs above.
+
 ## Recurring warehouse sync
 
 At 03, 09, 15 and 21 UTC, GitHub Actions checks [Costco Canada](https://www.costco.ca/o/-/coupons). Publishing uses only active warehouse cards with explicit province mappings. Every province in a feed must have the same regular price and savings. Savings must match the advertised discount. Cards without regional evidence and variable-weight items are logged and omitted. Online-only and delivery prices are excluded. Eco-fee cards carry discount facts only. All other sale prices are regular price minus savings, in integer cents.
