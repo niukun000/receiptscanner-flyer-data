@@ -70,13 +70,17 @@ def validate(doc,region):
         check(None in (r,d,s) or r-d==s,'Price mismatch '+o['offerId'])
 
 
-def official(html):
+def coupon_cards(html):
     # Decode Next.js Flight string fragments as data, never execute scripts.
     stream=''.join(json.loads(x)[1] for x in re.findall(r'self\.__next_f\.push\((\[1,.*?\])\)</script>',html))
     cards=[]
     for m in re.finditer('"couponCards":',stream):
         cards.extend(json.JSONDecoder().raw_decode(stream[m.end():])[0])
     check(cards and len(cards)==html.count('-item-description">'),'Missing Costco cards')
+    return cards
+
+
+def official_index(cards):
     out={}
     for c in cards:
         channel=c['applicability']
@@ -100,3 +104,7 @@ def official(html):
             out[sku]=row
     check(out,'No warehouse offers')
     return out
+
+
+def official(html):
+    return official_index(coupon_cards(html))

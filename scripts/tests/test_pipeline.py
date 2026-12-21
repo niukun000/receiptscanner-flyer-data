@@ -19,7 +19,7 @@ class Pipeline(unittest.TestCase):
     def setUp(self):
         self.docs={r:json.loads((ROOT/f'flyer-{r}-current.json').read_text()) for r in REGIONS}
         self.doc=self.docs['ON']
-        self.row=self.doc['offers'][0]
+        self.row=json.loads((ROOT/'flyer-ON-2026-12-07.json').read_text())['offers'][0]
         self.manifest={'regions':{r:{'validFrom':'2026-12-07'} for r in REGIONS},'feeds':digest(self.docs)}
 
     def test_existing(self):
