@@ -1,9 +1,8 @@
 name: Update Costco Canada flyers
 on:
   schedule:
-    - cron: '0 15 * * 1'
-    - cron: '0 3,9,21 * * *'
-    - cron: '0 15 * * 0,2-6'
+    - cron: '17 0,6,12,18 * * *'
+      timezone: 'America/Winnipeg'
   workflow_dispatch:
     inputs:
       dry_run:
