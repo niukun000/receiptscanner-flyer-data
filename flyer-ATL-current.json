@@ -2,519 +2,1370 @@
  "schemaVersion": 1,
  "retailer": "costco-ca",
  "channel": "warehouse",
- "region": "ATL",
  "currency": "CAD",
- "publishedAt": "2026-12-07T00:00:00-04:00",
+ "publishedAt": "2026-12-21T07:11:13+00:00",
+ "region": "ATL",
  "offers": [
   {
-   "offerId": "atl-2026-12-07-2013220",
+   "name": "Sonos Era 100 speaker",
    "itemNumbers": [
-    "2013220",
-    "2013221",
-    "2013222",
-    "2013223",
-    "2013224"
+    "1731876"
    ],
-   "name": "Scotch & Soda women's crew neck sweater",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 2199,
-   "discountCents": 500,
-   "salePriceCents": 1699
+   "validFrom": "2026-12-04",
+   "validTo": "2026-12-31",
+   "discountCents": 9000,
+   "offerId": "atl-2026-12-04-1731876"
   },
   {
-   "offerId": "atl-2026-12-07-2040850",
+   "name": "Hisense stainless steel refrigerator",
    "itemNumbers": [
-    "2040850",
-    "2040851",
-    "2040852",
-    "2040853",
-    "2040854",
-    "2040855",
-    "2040856"
+    "1751357"
    ],
-   "name": "Bench men's fleece full-zip",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 2999,
-   "discountCents": 800,
-   "salePriceCents": 2199
-  },
-  {
-   "offerId": "atl-2026-12-07-1831999",
-   "itemNumbers": [
-    "1831999",
-    "1832000",
-    "1832001",
-    "1832002",
-    "1832003",
-    "1832004",
-    "1832005"
-   ],
-   "name": "Bench men's fleece jogger",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 2499,
-   "discountCents": 600,
-   "salePriceCents": 1899
-  },
-  {
-   "offerId": "atl-2026-12-07-2509644",
-   "itemNumbers": [
-    "2509644"
-   ],
-   "name": "Lyra accent mat (73 x 116 cm)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 1999,
-   "discountCents": 400,
-   "salePriceCents": 1599
-  },
-  {
-   "offerId": "atl-2026-12-07-1781166",
-   "itemNumbers": [
-    "1781166"
-   ],
-   "name": "Dog Delights chewy lamb sticks (1.25 kg)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 1999,
-   "discountCents": 400,
-   "salePriceCents": 1599
-  },
-  {
-   "offerId": "atl-2026-12-07-45590",
-   "itemNumbers": [
-    "45590"
-   ],
-   "name": "Pomegranate arils (4 x 4 oz)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": null,
-   "discountCents": 300,
-   "salePriceCents": null
-  },
-  {
-   "offerId": "atl-2026-12-07-1669669",
-   "itemNumbers": [
-    "1669669"
-   ],
-   "name": "Tim Hortons original blend (80 K-Cups)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 5499,
-   "discountCents": 1500,
-   "salePriceCents": 3999
-  },
-  {
-   "offerId": "atl-2026-12-07-965949",
-   "itemNumbers": [
-    "965949"
-   ],
-   "name": "Cuisine Adventures spanakopita (1.36 kg)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 1999,
-   "discountCents": 400,
-   "salePriceCents": 1599
-  },
-  {
-   "offerId": "atl-2026-12-07-2544848",
-   "itemNumbers": [
-    "2544848"
-   ],
-   "name": "Olympic Southern Crunch wings (2 kg)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 2599,
-   "discountCents": 600,
-   "salePriceCents": 1999
-  },
-  {
-   "offerId": "atl-2026-12-07-432063",
-   "itemNumbers": [
-    "432063"
-   ],
-   "name": "KS goat cheese (2 x 300 g)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 999,
-   "discountCents": 200,
-   "salePriceCents": 799
-  },
-  {
-   "offerId": "atl-2026-12-07-525",
-   "itemNumbers": [
-    "525"
-   ],
-   "name": "Nestle Carnation Simply hot chocolate (1.9 kg)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 1699,
-   "discountCents": 400,
-   "salePriceCents": 1299
-  },
-  {
-   "offerId": "atl-2026-12-07-100778",
-   "itemNumbers": [
-    "100778"
-   ],
-   "name": "Frito-Lay Munchies snack mix (1.1 kg)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 949,
-   "discountCents": 250,
-   "salePriceCents": 699
-  },
-  {
-   "offerId": "atl-2026-12-07-1005175",
-   "itemNumbers": [
-    "1005175"
-   ],
-   "name": "Savanna Orchards honey roasted nut mix (850 g)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 1899,
-   "discountCents": 400,
-   "salePriceCents": 1499
-  },
-  {
-   "offerId": "atl-2026-12-07-8863654",
-   "itemNumbers": [
-    "8863654"
-   ],
-   "name": "Crunchmaster Perfect Pairings (4 x 142 g)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 1799,
-   "discountCents": 400,
-   "salePriceCents": 1399
-  },
-  {
-   "offerId": "atl-2026-12-07-2055797",
-   "itemNumbers": [
-    "2055797"
-   ],
-   "name": "Lindt pralines classiques (407 g)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 2299,
-   "discountCents": 500,
-   "salePriceCents": 1799
-  },
-  {
-   "offerId": "atl-2026-12-07-1004942",
-   "itemNumbers": [
-    "1004942"
-   ],
-   "name": "Olympic cocktail sausages (4 x 500 g)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 1999,
-   "discountCents": 400,
-   "salePriceCents": 1599
-  },
-  {
-   "offerId": "atl-2026-12-07-2633625",
-   "itemNumbers": [
-    "2633625"
-   ],
-   "name": "Charmin bath tissue (30 x 185)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 2999,
-   "discountCents": 600,
-   "salePriceCents": 2399
-  },
-  {
-   "offerId": "atl-2026-12-07-4645656",
-   "itemNumbers": [
-    "4645656"
-   ],
-   "name": "Tide Pods with Downy (104)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 3399,
-   "discountCents": 700,
-   "salePriceCents": 2699
-  },
-  {
-   "offerId": "atl-2026-12-07-2777815",
-   "itemNumbers": [
-    "2777815"
-   ],
-   "name": "Oral-B iO brush heads (7)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 5999,
-   "discountCents": 1200,
-   "salePriceCents": 4799
-  },
-  {
-   "offerId": "atl-2026-12-07-1896371",
-   "itemNumbers": [
-    "1896371"
-   ],
-   "name": "Gillette Fusion 5 cartridges (18)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 6499,
-   "discountCents": 1300,
-   "salePriceCents": 5199
-  },
-  {
-   "offerId": "atl-2026-12-07-8827199",
-   "itemNumbers": [
-    "8827199"
-   ],
-   "name": "Febreze air freshener (4 x 230 g)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 1399,
-   "discountCents": 300,
-   "salePriceCents": 1099
-  },
-  {
-   "offerId": "atl-2026-12-07-1806326",
-   "itemNumbers": [
-    "1806326"
-   ],
-   "name": "3-step stool",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 4999,
-   "discountCents": 1000,
-   "salePriceCents": 3999
-  },
-  {
-   "offerId": "atl-2026-12-07-2034221",
-   "itemNumbers": [
-    "2034221"
-   ],
-   "name": "Miu mixing bowls (14 pc)",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 3999,
-   "discountCents": 1000,
-   "salePriceCents": 2999
-  },
-  {
-   "offerId": "atl-2026-12-07-6536972",
-   "itemNumbers": [
-    "6536972"
-   ],
-   "name": "House & Home faux fur throw",
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 4999,
-   "discountCents": 1000,
-   "salePriceCents": 3999
-  },
-  {
-   "offerId": "atl-2026-11-23-9508277",
-   "itemNumbers": [
-    "9508277"
-   ],
-   "name": "LG 77 in. B6E OLED 4K TV",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 229499,
-   "discountCents": 40000,
-   "salePriceCents": 189499
-  },
-  {
-   "offerId": "atl-2026-11-23-8785565",
-   "itemNumbers": [
-    "8785565"
-   ],
-   "name": "Hisense 65 in. M75SR",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 79499,
-   "discountCents": 20000,
-   "salePriceCents": 59499
-  },
-  {
-   "offerId": "atl-2026-11-23-8785575",
-   "itemNumbers": [
-    "8785575"
-   ],
-   "name": "Hisense 75 in. M75SR",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 109499,
-   "discountCents": 30000,
-   "salePriceCents": 79499
-  },
-  {
-   "offerId": "atl-2026-11-23-6688055",
-   "itemNumbers": [
-    "6688055"
-   ],
-   "name": "TCL 55 in. M8L Pro",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 79499,
-   "discountCents": 25000,
-   "salePriceCents": 54499
-  },
-  {
-   "offerId": "atl-2026-11-23-5506975",
-   "itemNumbers": [
-    "5506975"
-   ],
-   "name": "Samsung 75 in. U7900H",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 79499,
-   "discountCents": 10000,
-   "salePriceCents": 69499
-  },
-  {
-   "offerId": "atl-2026-11-23-2056897",
-   "itemNumbers": [
-    "2056897"
-   ],
-   "name": "MSI 27 in. OLED monitor",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 49999,
-   "discountCents": 10000,
-   "salePriceCents": 39999
-  },
-  {
-   "offerId": "atl-2026-11-23-1479885",
-   "itemNumbers": [
-    "1479885"
-   ],
-   "name": "Acer Aspire Lite 15.6 in.",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 119999,
-   "discountCents": 30000,
-   "salePriceCents": 89999
-  },
-  {
-   "offerId": "atl-2026-11-23-2087969",
-   "itemNumbers": [
-    "2087969"
-   ],
-   "name": "HP OmniBook 3 16 in.",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 144999,
-   "discountCents": 40000,
-   "salePriceCents": 104999
-  },
-  {
-   "offerId": "atl-2026-11-23-9877445",
-   "itemNumbers": [
-    "9877445"
-   ],
-   "name": "HP OmniBook 5 OLED 14 in.",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 149999,
-   "discountCents": 25000,
-   "salePriceCents": 124999
-  },
-  {
-   "offerId": "atl-2026-11-23-8777940",
-   "itemNumbers": [
-    "8777940"
-   ],
-   "name": "Samsung S26 FE 128GB",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 104899,
-   "discountCents": 18000,
-   "salePriceCents": 86899
-  },
-  {
-   "offerId": "atl-2026-11-23-2076124",
-   "itemNumbers": [
-    "2076124",
-    "2076126"
-   ],
-   "name": "Bose QuietComfort SC (2nd gen)",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 43899,
-   "discountCents": 17000,
-   "salePriceCents": 26899
-  },
-  {
-   "offerId": "atl-2026-11-23-3824030",
-   "itemNumbers": [
-    "3824030"
-   ],
-   "name": "Shokz OpenRun SE",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 12999,
+   "validFrom": "2026-12-04",
+   "validTo": "2026-12-31",
    "discountCents": 4000,
-   "salePriceCents": 8999
+   "offerId": "atl-2026-12-04-1751357"
   },
   {
-   "offerId": "atl-2026-11-23-5418525",
+   "name": "Hisense 7.0 cu ft. chest freezer",
    "itemNumbers": [
-    "5418525"
+    "2067855"
    ],
-   "name": "Galaxy Tab A11+ 128GB",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 42899,
-   "discountCents": 16000,
-   "salePriceCents": 26899
-  },
-  {
-   "offerId": "atl-2026-11-23-7774114",
-   "itemNumbers": [
-    "7774114"
-   ],
-   "name": "Philips shaver Series 6000",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 13499,
-   "discountCents": 3500,
-   "salePriceCents": 9999
-  },
-  {
-   "offerId": "atl-2026-11-23-2884210",
-   "itemNumbers": [
-    "2884210"
-   ],
-   "name": "Chefman Crispinator Max 25L",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 19999,
-   "discountCents": 4000,
-   "salePriceCents": 15999
-  },
-  {
-   "offerId": "atl-2026-11-23-2034925",
-   "itemNumbers": [
-    "2034925"
-   ],
-   "name": "Elizabeth Arden Visible Difference cream",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 4899,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-27",
    "discountCents": 2000,
-   "salePriceCents": 2899
+   "offerId": "atl-2026-12-14-2067855"
   },
   {
-   "offerId": "atl-2026-11-23-2034926",
+   "name": "Dyson V15 Total Clean Extra cordless stick vacuum",
    "itemNumbers": [
-    "2034926"
+    "1711427"
    ],
-   "name": "Elizabeth Arden hyaluronic capsules",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-12-20",
-   "regularPriceCents": 4899,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-31",
+   "discountCents": 30000,
+   "offerId": "atl-2026-12-17-1711427"
+  },
+  {
+   "name": "Dyson V8 cyclone cordless vacuum",
+   "itemNumbers": [
+    "1799302"
+   ],
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-31",
+   "discountCents": 20000,
+   "offerId": "atl-2026-12-17-1799302"
+  },
+  {
+   "name": "Dyson V12 detect slim cordless vacuum",
+   "itemNumbers": [
+    "1899746"
+   ],
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-31",
+   "discountCents": 25000,
+   "offerId": "atl-2026-12-17-1899746"
+  },
+  {
+   "name": "General Mills Honey Nut Cheerios cereal",
+   "itemNumbers": [
+    "1134668"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 200,
+   "regularPriceCents": 999,
+   "salePriceCents": 799,
+   "offerId": "atl-2026-12-21-1134668"
+  },
+  {
+   "name": "3M Scotch-Brite lint rollers",
+   "itemNumbers": [
+    "1145682"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1649,
+   "salePriceCents": 1249,
+   "offerId": "atl-2026-12-21-1145682"
+  },
+  {
+   "name": "Swiffer Dusters dusting kit",
+   "itemNumbers": [
+    "1218587"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 2499,
+   "salePriceCents": 1999,
+   "offerId": "atl-2026-12-21-1218587"
+  },
+  {
+   "name": "GAP kids' hoodie",
+   "itemNumbers": [
+    "1324400"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-03",
+   "discountCents": 400,
+   "regularPriceCents": 1899,
+   "salePriceCents": 1499,
+   "offerId": "atl-2026-12-21-1324400"
+  },
+  {
+   "name": "Kirkland Signature variety dessert bars",
+   "itemNumbers": [
+    "1363855"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-27",
+   "discountCents": 500,
+   "regularPriceCents": 2299,
+   "salePriceCents": 1799,
+   "offerId": "atl-2026-12-21-1363855"
+  },
+  {
+   "name": "One Degree organic sprouted rolled oats",
+   "itemNumbers": [
+    "1380620"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 300,
+   "regularPriceCents": 1199,
+   "salePriceCents": 899,
+   "offerId": "atl-2026-12-21-1380620"
+  },
+  {
+   "name": "webber naturals extra strength lutein",
+   "itemNumbers": [
+    "1384681"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1999,
+   "salePriceCents": 1599,
+   "offerId": "atl-2026-12-21-1384681"
+  },
+  {
+   "name": "Olivieri seven-cheese rainbow tortellini",
+   "itemNumbers": [
+    "1391931"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1799,
+   "salePriceCents": 1399,
+   "offerId": "atl-2026-12-21-1391931"
+  },
+  {
+   "name": "Purex Premium or Cashmere Premium 2-ply bathroom tissue",
+   "itemNumbers": [
+    "1424970",
+    "4458722"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 550,
+   "regularPriceCents": 2699,
+   "salePriceCents": 2149,
+   "offerId": "atl-2026-12-21-1424970"
+  },
+  {
+   "name": "E&C’s Heavenly Hunks oatmeal dark chocolate cookies",
+   "itemNumbers": [
+    "1426238"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 300,
+   "regularPriceCents": 1149,
+   "salePriceCents": 849,
+   "offerId": "atl-2026-12-21-1426238"
+  },
+  {
+   "name": "Oral-B Glide Advanced dental floss",
+   "itemNumbers": [
+    "1457015"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1999,
+   "salePriceCents": 1599,
+   "offerId": "atl-2026-12-21-1457015"
+  },
+  {
+   "name": "Oral-B Max Clean toothbrushes",
+   "itemNumbers": [
+    "1474685",
+    "1474686"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1699,
+   "salePriceCents": 1299,
+   "offerId": "atl-2026-12-21-1474685"
+  },
+  {
+   "name": "webber naturals magnesium bisglycinate",
+   "itemNumbers": [
+    "1529991"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 600,
+   "regularPriceCents": 2999,
+   "salePriceCents": 2399,
+   "offerId": "atl-2026-12-21-1529991"
+  },
+  {
+   "name": "Inno Foods keto grain free granola",
+   "itemNumbers": [
+    "1552820"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 350,
+   "regularPriceCents": 1649,
+   "salePriceCents": 1299,
+   "offerId": "atl-2026-12-21-1552820"
+  },
+  {
+   "name": "Organika liquid enhanced collagen",
+   "itemNumbers": [
+    "1594575"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 600,
+   "regularPriceCents": 2599,
+   "salePriceCents": 1999,
+   "offerId": "atl-2026-12-21-1594575"
+  },
+  {
+   "name": "webber naturals vitamin K2 + D3",
+   "itemNumbers": [
+    "1616000"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 2499,
+   "salePriceCents": 1999,
+   "offerId": "atl-2026-12-21-1616000"
+  },
+  {
+   "name": "Joe Boxer organic cotton boxer briefs",
+   "itemNumbers": [
+    "1626210",
+    "1626211",
+    "1626212",
+    "1626213",
+    "1626214"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-27",
+   "discountCents": 500,
+   "regularPriceCents": 1999,
+   "salePriceCents": 1499,
+   "offerId": "atl-2026-12-21-1626210"
+  },
+  {
+   "name": "Leanfit organic plant-based vanilla protein",
+   "itemNumbers": [
+    "1633408"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1300,
+   "regularPriceCents": 5999,
+   "salePriceCents": 4699,
+   "offerId": "atl-2026-12-21-1633408"
+  },
+  {
+   "name": "Brita Champlain water pitcher",
+   "itemNumbers": [
+    "1652023"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 800,
+   "regularPriceCents": 3299,
+   "salePriceCents": 2499,
+   "offerId": "atl-2026-12-21-1652023"
+  },
+  {
+   "name": "Cetaphil moisturizing lotion",
+   "itemNumbers": [
+    "169940"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 1999,
+   "salePriceCents": 1499,
+   "offerId": "atl-2026-12-21-169940"
+  },
+  {
+   "name": "Systane Ultra preservative-free eye drops",
+   "itemNumbers": [
+    "1700958"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 2399,
+   "salePriceCents": 1899,
+   "offerId": "atl-2026-12-21-1700958"
+  },
+  {
+   "name": "Optimum Nutrition Gold Standard Whey chocolate protein powder",
+   "itemNumbers": [
+    "1704110"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 2500,
+   "regularPriceCents": 11499,
+   "salePriceCents": 8999,
+   "offerId": "atl-2026-12-21-1704110"
+  },
+  {
+   "name": "Lysol Advanced disinfecting wipes",
+   "itemNumbers": [
+    "1708072"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 600,
+   "regularPriceCents": 2599,
+   "salePriceCents": 1999,
+   "offerId": "atl-2026-12-21-1708072"
+  },
+  {
+   "name": "Kewpie mayonnaise",
+   "itemNumbers": [
+    "1710454"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 200,
+   "regularPriceCents": 899,
+   "salePriceCents": 699,
+   "offerId": "atl-2026-12-21-1710454"
+  },
+  {
+   "name": "Bounty Plus paper towel",
+   "itemNumbers": [
+    "1717599"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 650,
+   "regularPriceCents": 3249,
+   "salePriceCents": 2599,
+   "offerId": "atl-2026-12-21-1717599"
+  },
+  {
+   "name": "Optimum Nutrition Gold Standard Whey vanilla protein powder",
+   "itemNumbers": [
+    "1743473"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 2500,
+   "regularPriceCents": 11499,
+   "salePriceCents": 8999,
+   "offerId": "atl-2026-12-21-1743473"
+  },
+  {
+   "name": "Downy 2-in-1 Seaside Spa fabric softener",
+   "itemNumbers": [
+    "1774182"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1899,
+   "salePriceCents": 1499,
+   "offerId": "atl-2026-12-21-1774182"
+  },
+  {
+   "name": "Organika original enhanced collagen protein powder",
+   "itemNumbers": [
+    "1800076"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 2000,
+   "regularPriceCents": 8999,
+   "salePriceCents": 6999,
+   "offerId": "atl-2026-12-21-1800076"
+  },
+  {
+   "name": "webber naturals berberine",
+   "itemNumbers": [
+    "1829054"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 800,
+   "regularPriceCents": 3999,
+   "salePriceCents": 3199,
+   "offerId": "atl-2026-12-21-1829054"
+  },
+  {
+   "name": "Organika electrolytes variety pack",
+   "itemNumbers": [
+    "1830906"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "regularPriceCents": 3999,
+   "salePriceCents": 2999,
+   "offerId": "atl-2026-12-21-1830906"
+  },
+  {
+   "name": "Downy April Fresh fabric softener",
+   "itemNumbers": [
+    "1833033"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1899,
+   "salePriceCents": 1499,
+   "offerId": "atl-2026-12-21-1833033"
+  },
+  {
+   "name": "Crest Pro-Health Advanced toothpaste",
+   "itemNumbers": [
+    "1865116"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 350,
+   "regularPriceCents": 1699,
+   "salePriceCents": 1349,
+   "offerId": "atl-2026-12-21-1865116"
+  },
+  {
+   "name": "De’Longhi Nespresso espresso machine",
+   "itemNumbers": [
+    "1891711"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-31",
+   "discountCents": 3000,
+   "offerId": "atl-2026-12-21-1891711"
+  },
+  {
+   "name": "O’Keeffe’s hand cream",
+   "itemNumbers": [
+    "1897722"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 600,
+   "regularPriceCents": 2999,
+   "salePriceCents": 2399,
+   "offerId": "atl-2026-12-21-1897722"
+  },
+  {
+   "name": "Thermoflask 32-oz. stainless steel water bottle",
+   "itemNumbers": [
+    "1901817"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 600,
+   "regularPriceCents": 2999,
+   "salePriceCents": 2399,
+   "offerId": "atl-2026-12-21-1901817"
+  },
+  {
+   "name": "Beautyrest microfibre queen sheet set",
+   "itemNumbers": [
+    "1903334"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 600,
+   "regularPriceCents": 2999,
+   "salePriceCents": 2399,
+   "offerId": "atl-2026-12-21-1903334"
+  },
+  {
+   "name": "Tuffstore clear containers",
+   "itemNumbers": [
+    "1922960"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 1999,
+   "salePriceCents": 1499,
+   "offerId": "atl-2026-12-21-1922960"
+  },
+  {
+   "name": "Landia Home 6-piece bathroom set",
+   "itemNumbers": [
+    "1937943"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "regularPriceCents": 4999,
+   "salePriceCents": 3999,
+   "offerId": "atl-2026-12-21-1937943"
+  },
+  {
+   "name": "Puma women’s sports bra",
+   "itemNumbers": [
+    "1943650",
+    "1943651",
+    "1943652",
+    "1943653",
+    "1943654"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 2299,
+   "salePriceCents": 1799,
+   "offerId": "atl-2026-12-21-1943650"
+  },
+  {
+   "name": "Mondetta men’s crew",
+   "itemNumbers": [
+    "1973350",
+    "1973351",
+    "1973352",
+    "1973353",
+    "1973354"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1699,
+   "salePriceCents": 1299,
+   "offerId": "atl-2026-12-21-1973350"
+  },
+  {
+   "name": "Jachs NY men’s knit hoodie",
+   "itemNumbers": [
+    "1976654",
+    "1976655",
+    "1976656",
+    "1976657",
+    "1976658",
+    "1976659"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 2299,
+   "salePriceCents": 1799,
+   "offerId": "atl-2026-12-21-1976654"
+  },
+  {
+   "name": "Copper & Oak men's utility tech pant",
+   "itemNumbers": [
+    "1979750",
+    "1979751",
+    "1979752",
+    "1979753",
+    "1979754",
+    "1979755"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-27",
+   "discountCents": 500,
+   "regularPriceCents": 2499,
+   "salePriceCents": 1999,
+   "offerId": "atl-2026-12-21-1979750"
+  },
+  {
+   "name": "Schick intuition razor",
+   "itemNumbers": [
+    "1996042"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 800,
+   "regularPriceCents": 3599,
+   "salePriceCents": 2799,
+   "offerId": "atl-2026-12-21-1996042"
+  },
+  {
+   "name": "Native shampoo and conditioner",
+   "itemNumbers": [
+    "2016590"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "regularPriceCents": 3999,
+   "salePriceCents": 2999,
+   "offerId": "atl-2026-12-21-2016590"
+  },
+  {
+   "name": "Olay Regenerist day cream",
+   "itemNumbers": [
+    "2025235"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1100,
+   "regularPriceCents": 5499,
+   "salePriceCents": 4399,
+   "offerId": "atl-2026-12-21-2025235"
+  },
+  {
+   "name": "Olay Retinol Max",
+   "itemNumbers": [
+    "2025237"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
    "discountCents": 1200,
-   "salePriceCents": 3699
+   "regularPriceCents": 5999,
+   "salePriceCents": 4799,
+   "offerId": "atl-2026-12-21-2025237"
+  },
+  {
+   "name": "brüst dark roast protein coffee",
+   "itemNumbers": [
+    "2030838"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "offerId": "atl-2026-12-21-2030838"
+  },
+  {
+   "name": "Optimum Nutrition chocolate protein shake",
+   "itemNumbers": [
+    "2035899"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "offerId": "atl-2026-12-21-2035899"
+  },
+  {
+   "name": "Mary’s Organic Original gluten-free crackers",
+   "itemNumbers": [
+    "205208"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 300,
+   "regularPriceCents": 999,
+   "salePriceCents": 699,
+   "offerId": "atl-2026-12-21-205208"
+  },
+  {
+   "name": "Optimum Nutrition blueberry lemonade creatine",
+   "itemNumbers": [
+    "2052248"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 900,
+   "regularPriceCents": 3899,
+   "salePriceCents": 2999,
+   "offerId": "atl-2026-12-21-2052248"
+  },
+  {
+   "name": "Ninja Dual Zone air fryer",
+   "itemNumbers": [
+    "2056153"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 4000,
+   "offerId": "atl-2026-12-21-2056153"
+  },
+  {
+   "name": "Kotex Core heavy pads",
+   "itemNumbers": [
+    "2059049"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1999,
+   "salePriceCents": 1599,
+   "offerId": "atl-2026-12-21-2059049"
+  },
+  {
+   "name": "Gloria Vanderbilt women's textured stripe sweater",
+   "itemNumbers": [
+    "2059568"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-27",
+   "discountCents": 500,
+   "regularPriceCents": 2499,
+   "salePriceCents": 1999,
+   "offerId": "atl-2026-12-21-2059568"
+  },
+  {
+   "name": "Pulmuone teriyaki stir-fry udon",
+   "itemNumbers": [
+    "2062082"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 350,
+   "regularPriceCents": 1249,
+   "salePriceCents": 899,
+   "offerId": "atl-2026-12-21-2062082"
+  },
+  {
+   "name": "brüst french vanilla lactose-free protein coffee",
+   "itemNumbers": [
+    "2068767"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "offerId": "atl-2026-12-21-2068767"
+  },
+  {
+   "name": "MSI MAG 27-in. 4K UHD dual mode gaming monitor",
+   "itemNumbers": [
+    "2075051"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 9000,
+   "offerId": "atl-2026-12-21-2075051"
+  },
+  {
+   "name": "Cuisine Adventures franks in a blanket variety pack",
+   "itemNumbers": [
+    "2077022"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-27",
+   "discountCents": 400,
+   "regularPriceCents": 1799,
+   "salePriceCents": 1399,
+   "offerId": "atl-2026-12-21-2077022"
+  },
+  {
+   "name": "Serta queen hybrid mattress",
+   "itemNumbers": [
+    "2085631"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 15000,
+   "regularPriceCents": 67999,
+   "salePriceCents": 52999,
+   "offerId": "atl-2026-12-21-2085631"
+  },
+  {
+   "name": "Hisense Flexboom bluetooth speaker",
+   "itemNumbers": [
+    "2108061"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 5000,
+   "offerId": "atl-2026-12-21-2108061"
+  },
+  {
+   "name": "Made Good chocolate chip granola bars",
+   "itemNumbers": [
+    "2158349"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1499,
+   "salePriceCents": 1099,
+   "offerId": "atl-2026-12-21-2158349"
+  },
+  {
+   "name": "Champion women’s fleece jogger",
+   "itemNumbers": [
+    "2190580",
+    "2190581",
+    "2190582",
+    "2190583",
+    "2190584",
+    "2190585"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "regularPriceCents": 2499,
+   "salePriceCents": 1499,
+   "offerId": "atl-2026-12-21-2190580"
+  },
+  {
+   "name": "Epson EcoTank ET-3958 wireless all-in-one colour supertank printer",
+   "itemNumbers": [
+    "2233958"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 10000,
+   "offerId": "atl-2026-12-21-2233958"
+  },
+  {
+   "name": "Kirkland Signature vitamin B12",
+   "itemNumbers": [
+    "2234728"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 300,
+   "regularPriceCents": 1399,
+   "salePriceCents": 1099,
+   "offerId": "atl-2026-12-21-2234728"
+  },
+  {
+   "name": "Head & Shoulders Classic Clean anti-dandruff shampoo",
+   "itemNumbers": [
+    "2312452"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 550,
+   "regularPriceCents": 2299,
+   "salePriceCents": 1749,
+   "offerId": "atl-2026-12-21-2312452"
+  },
+  {
+   "name": "Sabatasso’s pizza singles",
+   "itemNumbers": [
+    "2392786"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1799,
+   "salePriceCents": 1399,
+   "offerId": "atl-2026-12-21-2392786"
+  },
+  {
+   "name": "Celebration cookies trio pack",
+   "itemNumbers": [
+    "2539458"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1399,
+   "salePriceCents": 999,
+   "offerId": "atl-2026-12-21-2539458"
+  },
+  {
+   "name": "Dawn Advanced Power dish soap",
+   "itemNumbers": [
+    "2652709"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 300,
+   "regularPriceCents": 1499,
+   "salePriceCents": 1199,
+   "offerId": "atl-2026-12-21-2652709"
+  },
+  {
+   "name": "fibre 1 chewy bars",
+   "itemNumbers": [
+    "2849352"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 350,
+   "regularPriceCents": 1499,
+   "salePriceCents": 1149,
+   "offerId": "atl-2026-12-21-2849352"
+  },
+  {
+   "name": "OxiClean triple power",
+   "itemNumbers": [
+    "2853751"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 2499,
+   "salePriceCents": 1999,
+   "offerId": "atl-2026-12-21-2853751"
+  },
+  {
+   "name": "Jamieson vitamin D3",
+   "itemNumbers": [
+    "2941401"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 300,
+   "regularPriceCents": 1499,
+   "salePriceCents": 1199,
+   "offerId": "atl-2026-12-21-2941401"
+  },
+  {
+   "name": "Olay Fresh Radiance body wash",
+   "itemNumbers": [
+    "2950785"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 1799,
+   "salePriceCents": 1299,
+   "offerId": "atl-2026-12-21-2950785"
+  },
+  {
+   "name": "Listerine Total Care Zero alcohol free mouthwash",
+   "itemNumbers": [
+    "295371"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1599,
+   "salePriceCents": 1199,
+   "offerId": "atl-2026-12-21-295371"
+  },
+  {
+   "name": "Starbucks Caffè Verona coffee",
+   "itemNumbers": [
+    "297676"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "regularPriceCents": 4899,
+   "salePriceCents": 3899,
+   "offerId": "atl-2026-12-21-297676"
+  },
+  {
+   "name": "Ninja Blendboss tumbler blender",
+   "itemNumbers": [
+    "2992752"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 3000,
+   "offerId": "atl-2026-12-21-2992752"
+  },
+  {
+   "name": "MSI Modern 16S AI+ Copilot+PC 16-in. laptop",
+   "itemNumbers": [
+    "3116000"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 15000,
+   "offerId": "atl-2026-12-21-3116000"
+  },
+  {
+   "name": "Swiffer dry sweeping cloth or wet mopping cloth refills",
+   "itemNumbers": [
+    "3380444",
+    "3380446"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 2399,
+   "salePriceCents": 1899,
+   "offerId": "atl-2026-12-21-3380444"
+  },
+  {
+   "name": "Jamieson vitamin C with zinc",
+   "itemNumbers": [
+    "3429203"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 350,
+   "regularPriceCents": 1699,
+   "salePriceCents": 1349,
+   "offerId": "atl-2026-12-21-3429203"
+  },
+  {
+   "name": "Champion women’s fleece crewneck",
+   "itemNumbers": [
+    "3540500",
+    "3540501",
+    "3540502",
+    "3540503",
+    "3540504",
+    "3540505"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "regularPriceCents": 2499,
+   "salePriceCents": 1499,
+   "offerId": "atl-2026-12-21-3540500"
+  },
+  {
+   "name": "Rio Mare tuna in olive oil",
+   "itemNumbers": [
+    "367154"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 300,
+   "regularPriceCents": 1499,
+   "salePriceCents": 1199,
+   "offerId": "atl-2026-12-21-367154"
+  },
+  {
+   "name": "Bare Bones chicken bone broth",
+   "itemNumbers": [
+    "3699282"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1999,
+   "salePriceCents": 1599,
+   "offerId": "atl-2026-12-21-3699282"
+  },
+  {
+   "name": "Vitamix Alta Pro blender",
+   "itemNumbers": [
+    "3916627",
+    "4916627"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 10000,
+   "offerId": "atl-2026-12-21-3916627"
+  },
+  {
+   "name": "Cuisinart 4-slice Belgian waffle maker with removable pancake plates",
+   "itemNumbers": [
+    "3923353"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-27",
+   "discountCents": 3000,
+   "offerId": "atl-2026-12-21-3923353"
+  },
+  {
+   "name": "Splenda no calorie sweetener",
+   "itemNumbers": [
+    "395960"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 700,
+   "regularPriceCents": 2699,
+   "salePriceCents": 1999,
+   "offerId": "atl-2026-12-21-395960"
+  },
+  {
+   "name": "HydraSense medium stream hydrating nasal care",
+   "itemNumbers": [
+    "408123"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 600,
+   "regularPriceCents": 2799,
+   "salePriceCents": 2199,
+   "offerId": "atl-2026-12-21-408123"
+  },
+  {
+   "name": "CeraVe moisturizing cream",
+   "itemNumbers": [
+    "4123588"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 750,
+   "regularPriceCents": 3499,
+   "salePriceCents": 2749,
+   "offerId": "atl-2026-12-21-4123588"
+  },
+  {
+   "name": "Align probiotic supplement",
+   "itemNumbers": [
+    "4211377"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1200,
+   "regularPriceCents": 5999,
+   "salePriceCents": 4799,
+   "offerId": "atl-2026-12-21-4211377"
+  },
+  {
+   "name": "Ninja Creami XL Deluxe 11-in-1 ice cream and frozen treat maker",
+   "itemNumbers": [
+    "4444590"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-03",
+   "discountCents": 5000,
+   "offerId": "atl-2026-12-21-4444590"
+  },
+  {
+   "name": "G.H. Cretors Chicago Mix popped corn",
+   "itemNumbers": [
+    "458287"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-03",
+   "discountCents": 250,
+   "regularPriceCents": 949,
+   "salePriceCents": 699,
+   "offerId": "atl-2026-12-21-458287"
+  },
+  {
+   "name": "Black Diamond marble Cheestrings",
+   "itemNumbers": [
+    "5086"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 300,
+   "regularPriceCents": 1499,
+   "salePriceCents": 1199,
+   "offerId": "atl-2026-12-21-5086"
+  },
+  {
+   "name": "Shark FlexStyle IonCurl ion hot air styler system with Curl IQ",
+   "itemNumbers": [
+    "5341339"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 7000,
+   "offerId": "atl-2026-12-21-5341339"
+  },
+  {
+   "name": "Samsung 98-in U9000H UHD 4K TV",
+   "itemNumbers": [
+    "5508098"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 20000,
+   "offerId": "atl-2026-12-21-5508098"
+  },
+  {
+   "name": "FoodSaver vacuum sealing system",
+   "itemNumbers": [
+    "5558298"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 4000,
+   "offerId": "atl-2026-12-21-5558298"
+  },
+  {
+   "name": "Acer Aspire Lite 15.6-in. laptop",
+   "itemNumbers": [
+    "6213598"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 22000,
+   "offerId": "atl-2026-12-21-6213598"
+  },
+  {
+   "name": "TCL 75-in A400U QD Mini-LED 4K TV",
+   "itemNumbers": [
+    "6593075"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 60000,
+   "offerId": "atl-2026-12-21-6593075"
+  },
+  {
+   "name": "Jamieson probiotic",
+   "itemNumbers": [
+    "6651913"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 700,
+   "regularPriceCents": 3299,
+   "salePriceCents": 2599,
+   "offerId": "atl-2026-12-21-6651913"
+  },
+  {
+   "name": "Well Greens juice",
+   "itemNumbers": [
+    "6655333"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "offerId": "atl-2026-12-21-6655333"
+  },
+  {
+   "name": "Good Foods chunky traditional guacamole",
+   "itemNumbers": [
+    "676857"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 400,
+   "regularPriceCents": 1399,
+   "salePriceCents": 999,
+   "offerId": "atl-2026-12-21-676857"
+  },
+  {
+   "name": "Puma men’s boxer briefs",
+   "itemNumbers": [
+    "6991000",
+    "6991001",
+    "6991002",
+    "6991003"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 1999,
+   "salePriceCents": 1499,
+   "offerId": "atl-2026-12-21-6991000"
+  },
+  {
+   "name": "Martha Stewart feather pillow",
+   "itemNumbers": [
+    "7777007"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "regularPriceCents": 3999,
+   "salePriceCents": 2999,
+   "offerId": "atl-2026-12-21-7777007"
+  },
+  {
+   "name": "Ajinomoto yakitori chicken with Japanese-style fried rice",
+   "itemNumbers": [
+    "819988"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 2199,
+   "salePriceCents": 1699,
+   "offerId": "atl-2026-12-21-819988"
+  },
+  {
+   "name": "Saputo Deluxe pizza mozzarella",
+   "itemNumbers": [
+    "83013"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 350,
+   "regularPriceCents": 1599,
+   "salePriceCents": 1249,
+   "offerId": "atl-2026-12-21-83013"
+  },
+  {
+   "name": "Lenovo IdeaPad Slim 3x, 15.3-in. touchscreen laptop",
+   "itemNumbers": [
+    "8303009"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 55000,
+   "offerId": "atl-2026-12-21-8303009"
+  },
+  {
+   "name": "Brita pitcher replacement filters",
+   "itemNumbers": [
+    "845993"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 900,
+   "regularPriceCents": 4499,
+   "salePriceCents": 3599,
+   "offerId": "atl-2026-12-21-845993"
+  },
+  {
+   "name": "Synear chicken soup dumplings",
+   "itemNumbers": [
+    "8888123"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 500,
+   "regularPriceCents": 1899,
+   "salePriceCents": 1399,
+   "offerId": "atl-2026-12-21-8888123"
+  },
+  {
+   "name": "Alani Nu energy drink variety pack",
+   "itemNumbers": [
+    "8888331"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 600,
+   "offerId": "atl-2026-12-21-8888331"
+  },
+  {
+   "name": "Lysol Advanced toilet bowl cleaner",
+   "itemNumbers": [
+    "937319"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 300,
+   "regularPriceCents": 1399,
+   "salePriceCents": 1099,
+   "offerId": "atl-2026-12-21-937319"
+  },
+  {
+   "name": "Metamucil premium blend fibre therapy powder with stevia",
+   "itemNumbers": [
+    "9405532"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 1000,
+   "regularPriceCents": 4999,
+   "salePriceCents": 3999,
+   "offerId": "atl-2026-12-21-9405532"
+  },
+  {
+   "name": "LG 65-in. QNED84B Mini-LED 4K TV",
+   "itemNumbers": [
+    "9508465"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 15000,
+   "offerId": "atl-2026-12-21-9508465"
+  },
+  {
+   "name": "LG 75-in. QNED84B Mini-LED 4K TV",
+   "itemNumbers": [
+    "9508475"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "discountCents": 30000,
+   "offerId": "atl-2026-12-21-9508475"
   }
- ],
- "_note": "Verified against the real Costco (West/ON/Atlantic) flyer at flyers.smartcanucks.ca, Dec 7-20 2026, via on-device OCR."
+ ]
 }
