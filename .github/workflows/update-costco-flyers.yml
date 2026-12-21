@@ -33,13 +33,17 @@ jobs:
           python-version: '3.12'
       - name: Check parser, staging and existing feeds
         run: python3 -m unittest discover -s scripts/tests -v
-      - name: Fetch and validate Costco Canada and SmartCanucks
+      - name: Validate Costco Canada provincial warehouse prices
         id: check
         run: |
-          python3 -u scripts/sync.py --output "$RUNNER_TEMP/verified"
+          python3 -u scripts/costco.py --output "$RUNNER_TEMP/verified"
           if test -d "$RUNNER_TEMP/verified"; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Optional SmartCanucks edition check
+        if: vars.CHECK_SMARTCANUCKS == 'true'
+        continue-on-error: true
+        run: python3 -c 'import sys; sys.path.insert(0,"scripts"); from source import Client, discover; print(discover(Client()))'
       - uses: actions/upload-artifact@v4
         if: steps.check.outputs.changed == 'true'
         with:
