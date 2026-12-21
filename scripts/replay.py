@@ -3,7 +3,7 @@ import argparse
 import json
 from pathlib import Path
 from cards import scan
-from sync import document, ROOT
+from sync import document, ROOT, archive_name
 from feed import REGIONS, PRICES
 
 def replay(source,output,date):
@@ -12,7 +12,7 @@ def replay(source,output,date):
         key='qc' if region=='QC' else 'west-on-atlantic-canada'
         paths=sorted(source.glob(f'costco-{key}-*.jpg'))
         rows,issues=scan(paths)
-        base=json.loads((ROOT/f'flyer-{region}-{date}.json').read_text())
+        base=json.loads((ROOT/archive_name(region,date)).read_text())
         sample=document(region,rows,base['publishedAt'])
         (output/f'sample-{region}.json').write_text(json.dumps(sample,ensure_ascii=False,indent=1))
         (output/f'issues-{region}.txt').write_text('\n'.join(issues))

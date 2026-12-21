@@ -48,7 +48,7 @@ jobs:
         if: steps.check.outputs.changed == 'true'
         with:
           name: verified-feeds
-          path: ${{ runner.temp }}/verified/*.json
+          path: ${{ runner.temp }}/verified/
           if-no-files-found: error
           retention-days: 1
   publish:

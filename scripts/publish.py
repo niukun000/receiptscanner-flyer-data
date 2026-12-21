@@ -6,7 +6,7 @@ import subprocess
 import sys
 from feed import REGIONS, validate
 from source import check
-from sync import MANIFEST, ROOT, digest
+from sync import MANIFEST, ROOT, digest, archive_name
 
 
 def batch(folder):
@@ -15,10 +15,8 @@ def batch(folder):
     docs={}
     for r in REGIONS:
         date=manifest['regions'][r]['validFrom']
-        import datetime
-        check(datetime.date.fromisoformat(date).isoformat()==date,'Bad date')
         name=f'flyer-{r}-current.json'
-        dated=f'flyer-{r}-{date}.json'
+        dated=archive_name(r,date)
         check((folder/name).read_bytes()==(folder/dated).read_bytes(),'Dated copy differs')
         docs[r]=json.loads((folder/name).read_text())
         validate(docs[r],r)
@@ -35,6 +33,7 @@ if __name__=='__main__':
     check(not subprocess.check_output(['git','status','--porcelain'],cwd=ROOT),'Checkout changed')
     for name in files:
         dest=ROOT/name
+        dest.parent.mkdir(parents=True,exist_ok=True)
         temp=dest.with_suffix('.tmp')
         with temp.open('xb') as stream:
             stream.write((folder/name).read_bytes())
