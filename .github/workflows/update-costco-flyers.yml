@@ -1,0 +1,80 @@
+name: Update Costco Canada flyers
+on:
+  schedule:
+    - cron: '0 15 * * 1'
+    - cron: '0 3,9,21 * * *'
+    - cron: '0 15 * * 0,2-6'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Validate without publishing
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+concurrency:
+  group: costco-regional-feeds
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: macos-latest
+    timeout-minutes: 45
+    outputs:
+      changed: ${{ steps.check.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check parser, staging and existing feeds
+        run: python3 -m unittest discover -s scripts/tests -v
+      - name: Fetch and validate Costco Canada and SmartCanucks
+        id: check
+        run: |
+          python3 -u scripts/sync.py --output "$RUNNER_TEMP/verified"
+          if test -d "$RUNNER_TEMP/verified"; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: steps.check.outputs.changed == 'true'
+        with:
+          name: verified-feeds
+          path: ${{ runner.temp }}/verified/*.json
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: sync
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || !inputs.dry_run)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        if: needs.sync.outputs.changed == 'true'
+        with:
+          name: verified-feeds
+          path: ${{ runner.temp }}/verified
+      - name: Publish one complete snapshot
+        if: needs.sync.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 scripts/publish.py "$RUNNER_TEMP/verified"
+          git diff --cached --quiet && exit 0
+          git -c user.name='PockeyBack Flyer Sync' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Sync verified Costco Canada warehouse flyers"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main
+      - name: Rebuild and verify GitHub Pages if feeds differ
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/pages.sh
