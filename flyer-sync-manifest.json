@@ -1,0 +1,34 @@
+{
+ "costco": {
+  "url": "https://www.costco.ca/o/-/coupons",
+  "hash": "ad85f3c9f8251eac936fd5d8c91c40f5c752cb0851f11a90c27d655310d7eb48"
+ },
+ "regions": {
+  "WEST": {
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "hash": "5084fa7a8c18a6a3037de900f869b09be0652b6478b4981de68218997e856406",
+   "offers": 115
+  },
+  "ON": {
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "hash": "5084fa7a8c18a6a3037de900f869b09be0652b6478b4981de68218997e856406",
+   "offers": 115
+  },
+  "QC": {
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "hash": "5084fa7a8c18a6a3037de900f869b09be0652b6478b4981de68218997e856406",
+   "offers": 115
+  },
+  "ATL": {
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-17",
+   "hash": "5084fa7a8c18a6a3037de900f869b09be0652b6478b4981de68218997e856406",
+   "offers": 115
+  }
+ },
+ "fetched_at": "2026-12-21T07:11:13+00:00",
+ "feeds": "5db7828ef0d31a6815079e0c265d3cfad54fb9d8f3df0e8e89efe3fcb39524f7"
+}
