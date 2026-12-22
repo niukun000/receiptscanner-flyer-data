@@ -3,7 +3,7 @@
  "retailer": "costco-ca",
  "channel": "warehouse",
  "currency": "CAD",
- "publishedAt": "2026-12-21T07:11:13+00:00",
+ "publishedAt": "2026-12-22T17:32:37+00:00",
  "region": "WEST",
  "offers": [
   {
@@ -22,8 +22,8 @@
     "1751357"
    ],
    "validFrom": "2026-12-04",
-   "validTo": "2026-12-31",
-   "discountCents": 4000,
+   "validTo": "2026-12-27",
+   "discountCents": 5000,
    "offerId": "west-2026-12-04-1751357"
   },
   {
@@ -751,18 +751,6 @@
    "offerId": "west-2026-12-21-2075051"
   },
   {
-   "name": "Cuisine Adventures franks in a blanket variety pack",
-   "itemNumbers": [
-    "2077022"
-   ],
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-27",
-   "discountCents": 400,
-   "regularPriceCents": 1799,
-   "salePriceCents": 1399,
-   "offerId": "west-2026-12-21-2077022"
-  },
-  {
    "name": "Serta queen hybrid mattress",
    "itemNumbers": [
     "2085631"
@@ -1051,16 +1039,6 @@
    "validTo": "2027-01-17",
    "discountCents": 10000,
    "offerId": "west-2026-12-21-3916627"
-  },
-  {
-   "name": "Cuisinart 4-slice Belgian waffle maker with removable pancake plates",
-   "itemNumbers": [
-    "3923353"
-   ],
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-27",
-   "discountCents": 3000,
-   "offerId": "west-2026-12-21-3923353"
   },
   {
    "name": "Splenda no calorie sweetener",

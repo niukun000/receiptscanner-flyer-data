@@ -1,34 +1,34 @@
 {
  "costco": {
   "url": "https://www.costco.ca/o/-/coupons",
-  "hash": "ad85f3c9f8251eac936fd5d8c91c40f5c752cb0851f11a90c27d655310d7eb48"
+  "hash": "c68f85293c5e48f7d332e0061dd43a26ad6bcd19a7764fc12545c2d943f5283b"
  },
  "regions": {
   "WEST": {
    "validFrom": "2026-12-21",
    "validTo": "2027-01-17",
-   "hash": "5084fa7a8c18a6a3037de900f869b09be0652b6478b4981de68218997e856406",
-   "offers": 115
+   "hash": "7969ecaaf71a946f6f79f3a5410936eb0a69b943bb03dd4025c391680c34b072",
+   "offers": 113
   },
   "ON": {
    "validFrom": "2026-12-21",
    "validTo": "2027-01-17",
-   "hash": "5084fa7a8c18a6a3037de900f869b09be0652b6478b4981de68218997e856406",
-   "offers": 115
+   "hash": "7969ecaaf71a946f6f79f3a5410936eb0a69b943bb03dd4025c391680c34b072",
+   "offers": 113
   },
   "QC": {
    "validFrom": "2026-12-21",
    "validTo": "2027-01-17",
-   "hash": "5084fa7a8c18a6a3037de900f869b09be0652b6478b4981de68218997e856406",
-   "offers": 115
+   "hash": "7969ecaaf71a946f6f79f3a5410936eb0a69b943bb03dd4025c391680c34b072",
+   "offers": 113
   },
   "ATL": {
    "validFrom": "2026-12-21",
    "validTo": "2027-01-17",
-   "hash": "5084fa7a8c18a6a3037de900f869b09be0652b6478b4981de68218997e856406",
-   "offers": 115
+   "hash": "7969ecaaf71a946f6f79f3a5410936eb0a69b943bb03dd4025c391680c34b072",
+   "offers": 113
   }
  },
- "fetched_at": "2026-12-21T07:11:13+00:00",
- "feeds": "5db7828ef0d31a6815079e0c265d3cfad54fb9d8f3df0e8e89efe3fcb39524f7"
+ "fetched_at": "2026-12-22T17:32:37+00:00",
+ "feeds": "5bda28ede4fa24c875d74db2e9693686804d1e6657213eb2af9f4e52e76ba108"
 }
