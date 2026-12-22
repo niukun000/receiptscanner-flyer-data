@@ -22,7 +22,7 @@ Each date folder holds the regional snapshots for that promotion period. For exa
 
 ## Recurring warehouse sync
 
-At 12:17 AM, 6:17 AM, 12:17 PM and 6:17 PM Central time (America/Regina), GitHub Actions checks [Costco Canada](https://www.costco.ca/o/-/coupons). Publishing uses only active warehouse cards with explicit province mappings. Every province in a feed must have the same regular price and savings. Savings must match the advertised discount. Cards without regional evidence and variable-weight items are logged and omitted. Online-only and delivery prices are excluded. Eco-fee cards carry discount facts only. All other sale prices are regular price minus savings, in integer cents.
+At 4:17 AM Central time (America/Regina) every Monday and Tuesday, GitHub Actions checks [Costco Canada](https://www.costco.ca/o/-/coupons). Publishing uses only active warehouse cards with explicit province mappings. Every province in a feed must have the same regular price and savings. Savings must match the advertised discount. Cards without regional evidence and variable-weight items are logged and omitted. Online-only and delivery prices are excluded. Eco-fee cards carry discount facts only. All other sale prices are regular price minus savings, in integer cents.
 
 Offer dates are individual. The dated copy uses the latest active promotion start date. A failed fetch, malformed table, contradictory amount, missing region, or drop of more than half the previous offer count stops publication. Unchanged results do not create a commit.
 
